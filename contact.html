@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | MovieRec</title>
+<meta name="description" content="MovieRec helps you find your next favorite movie.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">▶ Movie<span>Rec</span></a>
+  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="contact.html" class="active" aria-current="page">Contact</a><a href="privacy-faq.html">Privacy & FAQ</a></nav>
+</header>
+<main>
+<div class="page-hero"><h1>Contact us</h1><p>Questions, feedback or partnership ideas? Seif reads every message.</p></div>
+<section class="two-col"><form id="contact-form" novalidate>
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Topic<select name="topic"><option>General question</option><option>Recommendation feedback</option><option>Partnership</option><option>Report a problem</option></select></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label>
+<p class="error" id="form-error" role="alert" hidden></p>
+<button class="btn" type="submit">Send message</button>
+<p class="success" id="form-ok" role="status" hidden>Thanks! Your message is ready. We’ll reply within two working days.</p></form>
+<aside class="card"><h3>Other ways to reach us</h3>
+<p><b>Email</b><br>hello@movierec.example</p><p><b>Hours</b><br>Sun–Thu, 9am–5pm (Cairo time)</p><p><b>Social</b><br>YouTube · Instagram · X</p>
+<p class="muted">Looking for quick answers? See our <a class="link" href="privacy-faq.html#faq">FAQ</a>.</p></aside></section>
+</main>
+<footer>
+  <div class="foot-grid">
+    <div><div class="logo small">▶ Movie<span>Rec</span></div><p>Find, explore and enjoy the best movies, all in one place.</p></div>
+    <div><h4>Explore</h4><a href="services.html">Services</a><a href="portfolio.html">Case studies</a><a href="blog.html">Blog</a></div>
+    <div><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="privacy-faq.html">Privacy &amp; FAQ</a></div>
+    <div><h4>Follow</h4><a href="#">YouTube</a><a href="#">Instagram</a><a href="#">X</a></div>
+  </div>
+  <p class="copy">© 2026 MovieRec. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
